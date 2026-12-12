@@ -1,2 +1,2 @@
 # Founders
-A demo page of a tech founder from Benin
+A demo turned portfolio page of a boy from Benin (me :D)
