@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosa Erhabor | Student Developer</title>
+  <meta name="description" content="Nosa Erhabor studies Human-Centered AI at Texas Tech University. Try a sound recognition demo, play Gambit, and explore Nosa’s Unity and web projects.">
+  <meta name="theme-color" content="#09091a">
+  <link rel="icon" href="assets/alien.png">
+  <link rel="preload" href="assets/night.png" as="image">
+  <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/alien.png" alt="" width="38" height="28">Nosa Erhabor</a>
+    <nav aria-label="Main" id="nav">
+      <a href="#home" aria-current="location">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="button resume" download href="Nosa-Erhabor-Resume.pdf" aria-label="Download résumé (PDF)"><i class="download" aria-hidden="true"></i>Résumé</a>
+    <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false" hidden><i></i></button>
+  </div>
+</header>
+<main id="main">
+  <section id="home" aria-label="Introduction">
+    <div class="panorama" aria-hidden="true"></div>
+    <div class="wrap intro">
+      <h1>Hi, I’m <span>Nosa.</span></h1>
+      <p class="role"><span aria-hidden="true">&gt;</span> Student Developer<i aria-hidden="true"></i></p>
+      <p class="bio">I study Human-Centered AI at Texas Tech University and build web apps, AI tools, and games.</p>
+      <div class="actions">
+        <a href="#projects" class="button primary">View projects</a>
+        <div class="social">
+          <a href="https://github.com/FromBenin" aria-label="GitHub"><img src="assets/github.svg" alt=""></a>
+          <a href="https://www.linkedin.com/in/noecodes/" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a>
+          <a href="https://codepen.io/smartkid" aria-label="CodePen"><img src="assets/codepen.svg" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="wrap block">
+    <div class="head">
+      <h2><span class="pixels" aria-hidden="true"></span>Selected projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects" hidden>
+        <button data-filter="all" aria-pressed="true">All</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="games" aria-pressed="false">Games</button><button data-filter="unity" aria-pressed="false">Unity</button>
+      </div>
+    </div>
+    <div class="cards" aria-live="polite">
+      <article data-type="ai web">
+        <a class="cover sound" href="https://smartsounddetector.netlify.app/" aria-label="Open Smart Sound Detector demo"></a>
+        <div class="details">
+          <h3>Smart Sound Detector</h3>
+          <p>Identify sounds in real time with an audio model that runs in your browser. Try a simulated session without a microphone.</p>
+          <ul><li>JavaScript</li><li>TensorFlow.js</li><li>ONNX</li></ul>
+          <div class="links"><a href="https://smartsounddetector.netlify.app/">Try demo</a><a href="https://github.com/FromBenin/smart-sound-detector"><img src="assets/github.svg" alt="">Source</a></div>
+        </div>
+      </article>
+      <article data-type="ai web games">
+        <a class="cover chess" href="gambit/index.html" aria-label="Play Gambit"></a>
+        <div class="details">
+          <h3>Gambit</h3>
+          <p>Play chess against a friend or an AI with three difficulty levels. Ask for a hint, undo a move, or replay the match.</p>
+          <ul><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <div class="links"><a href="gambit/index.html">Play game</a><a href="https://github.com/FromBenin/Gambit-AI-Chess-Game"><img src="assets/github.svg" alt="">Source</a></div>
+        </div>
+      </article>
+      <article data-type="unity games">
+        <a class="cover recon" href="https://github.com/FromBenin/Project3-Final-Milestone---Phantom-Recon-Omega-Force-Heroes" aria-label="Explore Phantom Recon source code"></a>
+        <div class="details">
+          <h3>Phantom Recon</h3>
+          <p>Rescue astronauts and evade pursuing UFOs in a 3D Unity game. I used C# to control enemy movement, scoring, and health pickups.</p>
+          <ul><li>Unity</li><li>C#</li><li>3D</li></ul>
+          <div class="links"><a href="https://github.com/FromBenin/Project3-Final-Milestone---Phantom-Recon-Omega-Force-Heroes"><img src="assets/github.svg" alt="">View source</a></div>
+        </div>
+      </article>
+    </div>
+    <details id="lab">
+      <summary>Creative playground<span aria-hidden="true"></span></summary>
+      <div class="experiments">
+        <a href="https://codepen.io/smartkid/pen/EaYYLLX">Reaction Time Game<small>CodePen</small></a>
+        <a href="https://codepen.io/smartkid/pen/JoPPvry">Memory Card Matching<small>CodePen</small></a>
+        <a href="https://codepen.io/smartkid/pen/abGRNLp">Hyper Starfield<small>CodePen</small></a>
+        <a href="https://github.com/FromBenin/Project-2-Final-Milestone---Ultimate-Asteroid-Trooper--U.A.T.-">Ultimate Asteroid Trooper<small>Unity · GitHub</small></a>
+      </div>
+    </details>
+  </section>
+  <section class="wrap block split" id="about">
+    <div>
+      <h2><span class="pixels" aria-hidden="true"></span>About me</h2>
+      <p>I’m Nosa Erhabor, a student developer based in Dallas, Texas. I’m interested in how people learn to use software, especially when the software makes decisions.</p>
+      <p>In Gambit, that meant giving players a hint they could try on the board. In Smart Sound Detector, it meant showing how confident the model was about each sound. I used Codex to help develop both projects.</p>
+      <h3>Skills &amp; tools</h3>
+      <ul><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>C#</li><li>Unity</li><li>GitHub</li><li>Jupyter Notebook</li></ul>
+    </div>
+    <div class="education">
+      <h3>Education</h3>
+      <ol>
+        <li><strong>Texas Tech University</strong><p>B.S. in Human-Centered Artificial Intelligence</p><small>March 2026 – Present · Expected May 2029</small></li>
+        <li><strong>Penn State University</strong><p>Software Engineering</p><small>October – December 2025</small></li>
+        <li><strong>University of Advancing Technology</strong><p>Artificial Intelligence</p><small>January – August 2025</small></li>
+      </ol>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <h2>Let’s get in touch<span>.</span></h2>
+      <p>Have a project in mind or an internship opportunity? I’d love to hear from you.</p>
+      <a class="email" href="mailto:erhabornosaosahon@gmail.com">erhabornosaosahon@gmail.com</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><small>© 2026 Nosa Erhabor</small><a href="#home">Back to top</a></footer>
+</body>
+</html>
